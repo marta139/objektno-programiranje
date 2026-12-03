@@ -1,0 +1,70 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace prviprojekat
+{
+    internal class sfera
+    {
+        double x, y, z, r;
+        public sfera()
+        {
+            x = 0;
+            y = 0;
+            z = 0;
+            r = 1;
+        }
+        public sfera(double x1, double y1, double z1, double r1)
+        {
+            x = x1;
+            y = y1;
+            z = z1;
+            r = r1;
+        }
+        public double zapremina()
+        {
+            return x = 4 / 3 * r * r * r * Math.PI;
+        }
+        public void ispis()
+        {
+            Console.WriteLine("Koordinate: (" +x+ "," +y+ "," + z +")\n"+  "Poluprecnik: " + r + "  Zapremina: " + zapremina());
+        }
+       
+        /*public void set_R(double novo_r)
+        {
+            r = novo_r;
+        }
+        public double get_R()
+        {
+            return r;
+        }*/
+        public double R
+        {
+            get { return r; }
+            set { r = value; }
+        }
+        public double X
+        {
+            get { return x; }
+            set { x = value; }
+        }
+        public double Y
+        {
+            get { return y; }
+            set { y = value; }
+        }
+        public double Z
+        { 
+            get { return z; }
+            set { z = value; }
+        }
+        public double rastojanje(tacka3D M)
+        {
+            tacka3D centarsfere = new tacka3D(x, y, z);
+            double d = M.Rastojanje(centarsfere);
+            return d;
+        }
+    }
+}
