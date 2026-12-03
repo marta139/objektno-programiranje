@@ -1,0 +1,58 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace prviprojekat
+{
+    internal class tacka3D
+    {
+        double x, y,z;
+        public tacka3D()
+        {
+            x = 0; y = 0; z = 0;
+        }
+        public tacka3D(double x_koord, double y_koord, double z_koord)
+        {
+            x=x_koord;
+            y=y_koord;
+            z=z_koord;
+        }
+        public void ToString()
+        {
+            Console.WriteLine("Kordinatne tacke su: " + x + " , " + y + " , " +z);
+        }
+        public void set_X(double novo_x)
+        {
+            x = novo_x;
+        }
+        public void set_Y(double novo_y)
+        {
+            y = novo_y;
+        }
+        public double get_X()
+        { 
+            return x;
+        }
+        public double get_Y()
+        {
+            return y;
+        }
+        public double Rastojanje(tacka3D P)
+        {
+            double rastojanje = Math.Sqrt((x - P.x)*(x - P.x) + (y - P.y )*(y - P.y) + (z - P.z)*( z-  P.z));
+            return rastojanje;
+        }
+        public double Obim(tacka3D P, tacka3D Q)
+        {
+            double a, b, c;
+            a = P.Rastojanje(Q);
+            b = this.Rastojanje(P);
+            c = this.Rastojanje(Q);
+            return a + b + c;
+
+        }
+      
+    }
+}
