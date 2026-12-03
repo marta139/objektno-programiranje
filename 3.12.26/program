@@ -1,0 +1,122 @@
+namespace prviprojekat
+{
+    internal class Program
+    {
+        /*static void krug()
+        {
+             Console.WriteLine("Unesi poluprecni kruga");
+            double r = double.Parse (Console.ReadLine());
+            double O, P;
+            O = 2 * r * Math.PI;
+            P = r * r * Math.PI;
+
+            Console.WriteLine("Obim kruga sa tim poluprecniko je : " +O);
+            Console.WriteLine("Povrsina kruga sa tim poluprecniko je : " + P);
+       }
+        static void koordinate()
+        {
+            Console.WriteLine("unesi x za tacku A");
+            int x1 = int.Parse(Console.ReadLine());
+            Console.WriteLine("unesi y za tacku A");
+            int y1 = int.Parse(Console.ReadLine());
+            Console.WriteLine("unesi x za tacku B");
+            int x2 = int.Parse(Console.ReadLine());
+            Console.WriteLine("unesi y za tacku B");
+            int y2 = int.Parse(Console.ReadLine());
+
+            double r;
+            r = Math.Sqrt(Math.Abs(x1 - x2) + Math.Abs(y1 - y2));
+            Console.WriteLine("razdaljina izmedju tacaka je " + r);
+        }
+        static void novac ()
+        {
+            Console.WriteLine("unesi kolicinu novca");
+            int n = int.Parse(Console.ReadLine());
+            int n10 = n / 10;
+            int n5 = (n % 10) / 5;
+            int n1 = (n % 10) / 10;
+            Console.WriteLine("kovanice od 10 : " + n10);
+            Console.WriteLine("kovanice od 5 : " + n5);
+            Console.WriteLine("kovanice od 1 : " + n1); 
+        }
+        static void ocene()
+        {
+            Console.WriteLine("unesi ocenu");
+            double ocena = double.Parse(Console.ReadLine());
+            switch (ocena)
+            {
+                case 1:
+                    Console.WriteLine("Nedovoljan");
+                    break;
+                case 2:
+                    Console.WriteLine("Dovoljan");
+                    break;
+                case 3:
+                    Console.WriteLine("Dobar");
+                    break;
+                case 4:
+                    Console.WriteLine("Vrlo dobar");
+                    break;
+                case 5:
+                    Console.WriteLine("Odlican");
+                    break;
+                default:
+                    Console.WriteLine("Nepostojeca ocena");
+                    break;
+            }*/
+        /*static void zamena(ref int a, ref int b)
+        {
+            int t = a;
+            a = b;
+            b = t;
+        int a = int.Parse(Console.ReadLine());
+        int b = int.Parse(Console.ReadLine());
+        Console.WriteLine("Pre zamene :");
+        Console.WriteLine("a =" + a);
+        Console.WriteLine("b = " + b);
+        zamena(ref a, ref b);
+        Console.WriteLine("Posle zamene :");
+        Console.WriteLine("a = " + a);
+        Console.WriteLine("b = " + b);
+    }
+        void tacke()
+        {
+         tacka1 A = new tacka1();
+        A.ToString();
+        tacka1 B = new tacka1(-4,-3);
+        B.ToString();
+        tacka1 C = new tacka1(3.3, 6);
+        C.ToString();
+
+        double AB = A.Rastojanje(B);
+        Console.WriteLine("Rastojanje je " +AB);
+
+        double obimBAC = B.Obim(A, C);
+        Console.WriteLine(obimBAC);
+
+        tacka1 SimA = B.simetrijaPoXOsi();
+        SimA.ToString(); }*/
+        static void Main()
+        {
+           /* sfera s1 = new sfera();
+            s1.ispis();
+            sfera s = new sfera();
+            s.R = 5;
+            s.X = 2;
+            s.Y = 3;
+            s.Z = 4;
+            Console.WriteLine("poluprecnik je : " + s.R);
+            s.ispis();*/
+
+
+           sfera lopta = new sfera(0,0,0,4);
+           sfera globus = new sfera(1.0,1.0,1.0,12.0);
+           double rast = globus.rastojanje(new tacka3D(lopta.X, lopta.Y, lopta.Z));
+           Console.WriteLine("rastojanje je:" + rast);
+           /* tacka3D A = new tacka3D();
+            tacka3D B = new tacka3D(1,1,1);
+            double rast = A.Rastojanje(B);
+            Console.WriteLine("Rastojanje je : " + rast);*/
+        }
+    }
+}
